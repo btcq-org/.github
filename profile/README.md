@@ -6,5 +6,5 @@ qbtc is a Cosmos SDK blockchain where Bitcoin holders claim tokens by proving, w
 
 - Website: [qbtc.net](https://qbtc.net)
 - Documentation: [docs.qbtc.net](https://docs.qbtc.net)
-- Chain: [btcq-org/qbtc](https://github.com/btcq-org/qbtc)
-- Explorer: [btcq-org/explorer](https://github.com/btcq-org/explorer)
+- Chain: [qbtc-net/qbtc](https://github.com/qbtc-net/qbtc)
+- Explorer: [qbtc-net/explorer](https://github.com/qbtc-net/explorer)
